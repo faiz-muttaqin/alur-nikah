@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#173b42" />
+  <meta name="description" content="Peta alur dan checklist dokumen pernikahan resmi di Indonesia. Panduan mandiri, tanpa akun dan tanpa menyimpan data identitas." />
+  <meta property="og:title" content="Alur Nikah — Urus dokumen dengan jelas" />
+  <meta property="og:description" content="Peta interaktif dan checklist KUA untuk calon pengantin di Indonesia." />
+  <link rel="icon" type="image/svg+xml" href="./assets/icon.svg" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="stylesheet" href="./style.css" />
+  <title>Alur Nikah — Panduan dokumen pernikahan</title>
+</head>
+<body>
+  <svg aria-hidden="true" class="sprite" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-map" viewBox="0 0 24 24"><path d="m3 6 6-3 6 3 6-3v15l-6 3-6-3-6 3zM9 3v15m6-12v15"/></symbol>
+    <symbol id="i-id" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="3"/><circle cx="8" cy="10" r="2"/><path d="M4.7 16c.7-2.5 5.8-2.5 6.6 0M14 9h5m-5 4h5m-5 4h3"/></symbol>
+    <symbol id="i-health" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M9 5V3h6v2M8 12h8m-4-4v8"/></symbol>
+    <symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 21v-2a6 6 0 0 1 12 0v2m2-16a3 3 0 0 1 0 6m2 10v-2a6 6 0 0 0-3-5"/></symbol>
+    <symbol id="i-office" viewBox="0 0 24 24"><path d="M3 21V7l9-4 9 4v14ZM3 21h18M8 10h2m4 0h2M8 14h2m4 0h2m-5 7v-4h6v4"/></symbol>
+    <symbol id="i-transfer" viewBox="0 0 24 24"><path d="M3 7h17m-4-4 4 4-4 4M21 17H4m4-4-4 4 4 4"/></symbol>
+    <symbol id="i-browser" viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="18" rx="3"/><path d="M2 9h20M6 6h.01M10 6h.01m-4 8h5m-5 4h9"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 4 6v6c0 5 3.1 8.3 8 10 4.9-1.7 8-5 8-10V6Z"/><path d="m8 12 3 3 5-6"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M20.8 5.6a5 5 0 0 0-7.1 0L12 7.3l-1.7-1.7a5 5 0 0 0-7.1 7.1L12 21l8.8-8.3a5 5 0 0 0 0-7.1Z"/></symbol>
+    <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="16" rx="3"/><path d="M2 9h20m-5 5h3m-15-9 11-3v3"/></symbol>
+    <symbol id="i-rings" viewBox="0 0 24 24"><circle cx="8" cy="14" r="6"/><circle cx="16" cy="14" r="6"/><path d="m13 4 3-2 3 2-3 3z"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="m2 11 10-8 10 8v10H2zM9 21v-7h6v7"/></symbol>
+    <symbol id="i-pen" viewBox="0 0 24 24"><path d="m4 20 4-.8L20 7.2 16.8 4 4.8 16Zm10-14 4 4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-5 5-5 13 0 18 5-5 5-13 0-18Z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 18v3h16v-3"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6C9 4 5 4 2 5v14c3-1 7-1 10 1 3-2 7-2 10-1V5c-3-1-7-1-10 1Zm0 0v14"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 11v6m0-10v.4"/></symbol>
+    <symbol id="i-print" viewBox="0 0 24 24"><path d="M6 9V3h12v6M6 18H3v-8h18v8h-3m-12-4h12v8H6z"/></symbol>
+  </svg>
+  <header class="header">
+    <div class="container header-inner">
+      <a class="brand" href="#awal" aria-label="Beranda Alur Nikah"><img src="./assets/icon.svg" alt="" width="38" height="38"/><span>alur<span class="brand-accent">nikah</span><small>panduan mandiri</small></span></a>
+      <nav class="header-nav" aria-label="Navigasi utama"><a href="#jelajahi">Lihat alur</a><a href="#sumber">Sumber resmi</a><a class="nav-cta" href="https://simkah4.kemenag.go.id/" target="_blank" rel="noopener noreferrer">SIMKAH <span aria-hidden="true">↗</span></a></nav>
+    </div>
+  </header>
+  <main id="awal">
+    <section class="hero container">
+      <div class="hero-copy">
+        <span class="eyebrow"><span class="eyebrow-dot"></span> PANDUAN BERDASARKAN STANDAR KUA 2026</span>
+        <h1>Urus berkas nikah,<br><em>tanpa bingung</em> harus ke mana.</h1>
+        <p>Rute dari kelurahan hingga buku nikah, dengan dokumen yang perlu dibawa, cabang untuk kondisi khusus, dan progres yang bisa dicentang.</p>
+        <div class="hero-actions"><a class="btn primary" href="#jelajahi">Jelajahi alur <span aria-hidden="true">→</span></a><a class="btn light" href="#sumber">Lihat dasar aturan</a></div>
+        <div class="hero-assurance"><span>✓ Tidak perlu login</span><span>✓ Progres tersimpan di perangkat</span><span>✓ Tanpa input NIK</span></div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi vektor perjalanan dari berkas ke akad" role="img">
+        <svg viewBox="0 0 460 360" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="19" y="22" width="422" height="318" rx="38" fill="#dcebdc"/>
+          <circle cx="363" cy="85" r="47" fill="#f8e0b5"/><circle cx="74" cy="270" r="42" fill="#c5d8d0"/>
+          <path d="M74 237q45-119 165-91t150-53" stroke="#8baea2" stroke-width="5" stroke-dasharray="9 11" fill="none" stroke-linecap="round"/>
+          <rect x="74" y="142" width="139" height="161" rx="17" fill="#fffdf8" stroke="#bad3c2" stroke-width="2" transform="rotate(-8 74 142)"/>
+          <rect x="92" y="160" width="139" height="161" rx="17" fill="#fff" stroke="#b9cfc3" stroke-width="2" transform="rotate(3 92 160)"/>
+          <rect x="119" y="179" width="79" height="10" rx="5" fill="#c7dbd1"/><rect x="119" y="199" width="95" height="7" rx="3.5" fill="#e1eae5"/><rect x="119" y="216" width="75" height="7" rx="3.5" fill="#e1eae5"/><rect x="119" y="233" width="87" height="7" rx="3.5" fill="#e1eae5"/>
+          <circle cx="166" cy="276" r="25" fill="#e0eee3"/><path d="m153 275 9 9 17-20" fill="none" stroke="#2c7b66" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M248 143 318 88l70 55v113H248z" fill="#1a4b50"/><path d="m236 145 82-65 82 65" fill="none" stroke="#1a4b50" stroke-width="13" stroke-linecap="round" stroke-linejoin="round"/><rect x="268" y="159" width="23" height="29" rx="5" fill="#b2d6c1"/><rect x="345" y="159" width="23" height="29" rx="5" fill="#b2d6c1"/><rect x="305" y="200" width="32" height="56" rx="5" fill="#f8dfb2"/>
+          <path d="M264 277h111" stroke="#1a4b50" stroke-width="8" stroke-linecap="round"/><rect x="255" y="261" width="129" height="16" rx="6" fill="#2d7771"/>
+          <circle cx="354" cy="94" r="28" fill="#fefdf8"/><path d="m343 93 8 8 16-18" fill="none" stroke="#338470" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+          <g fill="#f6bf7a"><path d="m294 48 4 9 10 1-8 7 2 10-8-5-9 5 2-10-8-7 10-1z"/><circle cx="58" cy="90" r="7"/><circle cx="396" cy="292" r="5"/></g>
+        </svg>
+        <div class="art-note"><span class="art-note-icon">✓</span><div><b>Selangkah demi selangkah</b><small>Dari dokumen awal sampai sah tercatat</small></div></div>
+      </div>
+    </section>
+
+    <section class="stats-bar"><div class="container stats-inner"><div><b>2</b><span>mode panduan</span></div><div><b>12</b><span>tahapan interaktif</span></div><div><b>2026</b><span>acuan standar KUA</span></div><p>Bukan situs resmi pemerintah. Selalu konfirmasi syarat kelurahan dan KUA tujuan.</p></div></section>
+
+    <section class="workspace container" id="jelajahi">
+      <div class="section-top"><div><span class="eyebrow muted">PILIH CARA MEMULAI</span><h2>Setiap pasangan punya alur yang berbeda.</h2><p>Mulai dari panduan praktis, atau sesuaikan kondisi untuk melihat percabangan.</p></div></div>
+      <div class="tabs" role="tablist" aria-label="Mode aplikasi"><button class="tab active" id="tab-praktis" role="tab" aria-controls="panel-praktis" aria-selected="true" data-tab="praktis"><span>01</span> Panduan praktis</button><button class="tab" id="tab-semua" role="tab" aria-controls="panel-semua" aria-selected="false" data-tab="semua"><span>02</span> Peta semua jalur</button></div>
+
+      <div class="utility"><div class="progress-cluster"><div class="progress-label"><strong id="progress-text">0 dari 0 berkas selesai</strong><small id="progress-note">Progres untuk kondisi yang sedang dipilih</small></div><div class="progress-track" role="progressbar" aria-label="Progres checklist" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="progress-bar"><span id="progress-fill"></span></div></div><div class="utility-actions"><button class="tiny-btn" type="button" id="export-btn" title="Unduh progres sebagai JSON"><svg><use href="#i-download"/></svg> Ekspor</button><button class="tiny-btn" type="button" id="import-btn">Impor</button><button class="tiny-btn" type="button" id="print-btn"><svg><use href="#i-print"/></svg> Cetak</button><button class="tiny-btn" type="button" id="reset-btn">Reset</button><input type="file" id="import-file" accept="application/json,.json" hidden /></div></div>
+
+      <section class="tab-panel" id="panel-praktis" role="tabpanel" aria-labelledby="tab-praktis">
+        <div class="intro-strip"><div class="strip-symbol"><svg><use href="#i-transfer"/></svg></div><div><strong>Contoh jalur: WNI Muslim, dewasa, pertama menikah</strong><p>Satu calon lintas kecamatan, akad di luar kantor/jam kerja KUA. Tanpa nama atau lokasi pribadi. Klik tiap kartu untuk melihat rincian dan ceklis.</p></div><button id="show-all" type="button" class="text-link">Ubah kondisi <span aria-hidden="true">→</span></button></div>
+        <div id="quick-route" class="quick-route"></div>
+      </section>
+
+      <section class="tab-panel" id="panel-semua" role="tabpanel" aria-labelledby="tab-semua" hidden>
+        <div class="scenario-box"><div class="scenario-heading"><div><span class="eyebrow muted">SIMULATOR KONDISI</span><h3>Pilih yang sesuai dengan calon pengantin.</h3><p>Centang hanya kondisi yang berlaku. Alur dan daftar berkas akan disesuaikan otomatis.</p></div><button type="button" id="default-btn" class="text-link">Kembali ke contoh awal ↻</button></div><div id="scenario-controls" class="scenario-controls"></div><label class="select-line">Status perkawinan terdahulu <select id="marital-select"><option value="first">Belum pernah menikah</option><option value="divorced">Cerai hidup</option><option value="widowed">Cerai mati / ditinggal pasangan wafat</option></select></label></div>
+        <div class="flow-heading"><div><span class="eyebrow muted">PETA PERJALANAN</span><h3>Alur administrasi sesuai kondisi</h3></div><span class="helper-tag">Ketuk kartu untuk melihat dokumen</span></div>
+        <div id="all-route" class="all-route"></div>
+        <div class="branch-section" id="branch-section"></div>
+      </section>
+
+      <section class="document-section" aria-label="Tracker dokumen">
+        <div class="doc-header"><div><span class="eyebrow muted">CHECKLIST DINAMIS</span><h2>Dokumen yang perlu disiapkan</h2><p>Terpisah untuk masing-masing calon. Item khusus otomatis muncul ketika kondisi relevan diaktifkan.</p></div><span class="save-info"><svg><use href="#i-shield"/></svg> Disimpan lokal di browser</span></div>
+        <div class="doc-filters"><button type="button" class="filter active" data-filter="all" aria-pressed="true">Semua</button><button type="button" class="filter" data-filter="pending" aria-pressed="false">Belum selesai</button><button type="button" class="filter" data-filter="done" aria-pressed="false">Selesai</button></div>
+        <div id="document-list" class="document-list"></div>
+      </section>
+    </section>
+
+    <section class="decision-guide container"><div class="decision-graphic" aria-hidden="true"><div class="decision-diamond">Berkas<br>lengkap?</div><div class="decision-arrows"><span>↙ Ya</span><span>Tidak ↘</span></div><div class="decision-outputs"><span>Proses berlanjut ✓</span><span>Lengkapi & periksa ulang ↺</span></div></div><div><span class="eyebrow muted">JIKA ADA MASALAH</span><h2>Ditolak bukan berarti alurnya berakhir.</h2><p>Bila dokumen belum lengkap, minta daftar kekurangan dari KUA, perbaiki ke instansi penerbit, lalu serahkan kembali untuk diperiksa. Bila persyaratan hukum belum terpenuhi, ikuti jalur penyelesaian yang ditunjukkan petugas—bukan membuat surat sendiri.</p><a href="https://bimasislam.kemenag.go.id/storage/artikel/2026/10/1793441797-7d2e52fece6d.pdf#page=6" target="_blank" rel="noopener noreferrer">Baca standar resmi proses verifikasi <span aria-hidden="true">↗</span></a></div></section>
+
+    <section class="sources-area" id="sumber"><div class="container"><div class="source-heading"><div><span class="eyebrow muted">RUJUKAN YANG DAPAT DICEK</span><h2>Bukan cuma kata orang.</h2><p>Setiap tahapan memiliki tautan sumber. Prioritaskan aturan dan standar pelayanan terbaru daripada infografis lama.</p></div><span class="verified-date">Ditinjau 8 Desember 2026</span></div><div id="source-list" class="sources-grid"></div><div class="source-note"><svg><use href="#i-info"/></svg><div><strong>Catatan penting</strong><p>Fokus versi pertama adalah pencatatan pernikahan Muslim melalui KUA di Indonesia. Jalur agama lain melalui instansi pencatatan sipil dan pernikahan WNI di luar negeri memerlukan riset terpisah. Penggunaan dokumen dan logo instansi resmi tunduk pada sumber dan izin masing-masing.</p></div></div></div></section>
+  </main>
+  <footer class="footer"><div class="container footer-inner"><div><span class="footer-brand">alur<span>nikah</span></span><p>Teman persiapan administrasi, bukan pengganti KUA.</p></div><div><span>Open-source · Tanpa pelacakan · Tanpa data identitas</span><a href="#awal">Kembali ke atas ↑</a></div></div></footer>
+  <dialog id="detail-modal" class="detail-modal" aria-labelledby="modal-title"><div class="modal-content"><button class="modal-close" type="button" id="modal-close" aria-label="Tutup">✕</button><div id="modal-body"></div></div></dialog>
+  <div class="toast" id="toast" aria-live="polite" role="status"></div>
+  <script type="module" src="./src/app.js"></script>
+</body></html>
