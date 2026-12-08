@@ -36,3 +36,11 @@ Source edit di root selalu harus dicerminkan ke `/docs` (index.html, style.css, 
 
 ## QA
 Periksa 320, 360, 390, 430, 768, 1024, 1440 px; zoom 200%; tidak ada horizontal overflow; SVG tidak terpotong; semua kartu, tab, checklist, modal, ekspor dan impor berfungsi. Tes keyboard focus dan sistem reduced motion.
+
+## Rincian tahap collapsible (v3)
+- Setiap langkah memakai elemen native `<details><summary>` sehingga dapat dibuka dengan tap, Enter, dan Space.
+- Ringkasan menonjolkan **URUS DI** beserta instansi; panel yang dibuka memisahkan **Bawa/siapkan**, **Checklist tahap ini**, dan **Hasil yang perlu diperoleh**.
+- Checklist di dalam panel menggunakan ID dokumen yang sama dengan tracker global dan modal, disimpan di `localStorage` dengan key v1 supaya progres lama tidak hilang; tidak mengirim data identitas ke server.
+- Status panel terbuka hanya memori sesi, tidak perlu disinkronkan antartab atau disimpan permanen.
+- Perubahan checkbox me-render ulang dua mode tetapi status panel terbuka dipertahankan melalui `expandedSteps`.
+- Source root dan `/docs` selalu disinkronkan; service worker mendapat versi cache baru.
