@@ -156,3 +156,7 @@ body{background:var(--route-paper);color:var(--route-ink);font-size:15px}
   .journey-step .step-card{box-shadow:none}
   .journey-step::before{background:#aaa!important}
 }
+
+/* Prevent legacy mobile-only arrows from detaching from timeline cards. */
+.all-route .journey-step .step-card::after{content:none!important;display:none!important}
+.all-route .journey-step:last-child::before{content:none!important}
