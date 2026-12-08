@@ -33,24 +33,19 @@ npm run serve
 
 Jangan membuka `index.html` melalui `file://` karena modul ES dan service worker perlu HTTP(S).
 
-## Deploy gratis ke GitHub Pages
+## Deploy ke GitHub Pages
 
-1. Buat repository baru (misalnya `alur-nikah`), lalu tambahkan seluruh isi folder proyek ini.
-2. Di repository, pilih **Settings → Pages → Build and deployment → Deploy from a branch**.
-3. Pilih **main**, folder **/(root)**, lalu simpan. Situs akan disajikan sebagai statis. Jangan mengunggah dokumen pribadi ke repo.
-4. Pastikan browser dapat membuka dua mode, memunculkan modal, menyimpan centang, dan mengakses link sumber.
+Website ini **statis tanpa build** (HTML/CSS/JavaScript + SVG). Workflow [`.github/workflows/pages.yml`](.github/workflows/pages.yml) secara otomatis menjalankan tes, mengemas berkas situs saja, dan mencoba deploy setiap ada push ke `main`. Berkas riset internal di `docs/` **tidak** masuk ke artifact publikasi.
 
-Jika menggunakan Git CLI setelah membuat repo kosong:
+**Aktivasi satu kali oleh admin repository:**
 
-```bash
-git init -b main
-git add .
-git commit -m "feat: initial visual marriage administration guide"
-git remote add origin https://github.com/USERNAME/alur-nikah.git
-git push -u origin main
-```
+1. Buka [Settings → Pages](https://github.com/faiz-muttaqin/alur-nikah/settings/pages).
+2. Pada **Build and deployment → Source**, pilih **GitHub Actions**.
+3. Jika fitur Pages tidak tersedia karena repository **private** di akun GitHub Free, pilih salah satu: ubah repo menjadi **public** (pastikan tak ada data sensitif), atau gunakan paket GitHub yang mendukung Pages pada private repo.
+4. Buka **Actions → Deploy Alur Nikah to GitHub Pages** dan jalankan ulang workflow jika sebelumnya gagal, atau lakukan push baru ke `main`.
+5. Periksa URL pada **Settings → Pages** setelah workflow berhasil. Situs Pages biasa **terbuka untuk publik** walaupun repository private.
 
-`USERNAME` adalah placeholder; ganti dengan pemilik repository sebenarnya.
+Publikasi biasanya sederhana tanpa compile; GitHub menyebut perubahan bisa membutuhkan hingga **10 menit** untuk tampil. Jangan menambahkan berkas identitas, scan, NIK, atau tautan privat ke aset publik. Perubahan pada `main` memicu publikasi otomatis setelah situs diaktifkan.
 
 ## Mengapa bukan SQLite sekarang?
 
