@@ -34,3 +34,10 @@ Animasi menjelaskan perubahan status UI: **tahap dibuka**, **dokumen dicentang**
 - Atur reduced-motion pada OS/browser → tidak ada gerakan atau looping.
 - Check viewport HP dan browser Safari/Firefox: jika native accordion tidak mendukung slide, disclosure tetap berfungsi.
 - Simpan perubahan source ke root dan `/docs`, naikkan versi Service Worker.
+
+## Perbaikan 13 Desember 2026: animasi hero dipulihkan
+- CSS v4 secara tidak sengaja menimpa `route-walk` dengan `animation:none`; aturan tersebut dihapus.
+- Animasi garis titik SVG berjalan perlahan selama 14 detik dalam loop yang mulus; empat kartu ilustrasi naik turun maksimal 3px dalam siklus 6,5 detik dengan delay berbeda.
+- Gerakan konstan hanya diterapkan pada ilustrasi dekoratif. Interaksi accordion dan checklist tetap singkat dan fokus pada umpan balik.
+- Jika OS mengaktifkan `prefers-reduced-motion:reduce`, semua animasi hero dimatikan.
+- Cache PWA diperbarui untuk memastikan perubahan CSS tidak tertahan oleh Service Worker lama.

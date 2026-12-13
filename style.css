@@ -299,8 +299,20 @@ body{background:var(--route-paper);color:var(--route-ink);font-size:15px}
              background-color var(--motion-fast) ease;
 }
 .journey-step .step-detail-btn:hover{transform:translateY(-1px)}
-/* Prefer feedback after interaction. Avoid permanently moving decorative route lines. */
-.hero-journey-path{animation:none}
+/* Restore the original living journey map: calm, continuous route motion. */
+.hero-journey-path{animation:route-walk 14s linear infinite}
+.hero-art>svg .hero-stage{
+  transform-box:fill-box;
+  transform-origin:center;
+  animation:hero-stage-float 6.5s ease-in-out infinite;
+}
+.hero-art>svg .hero-stage-two{animation-delay:-1.6s}
+.hero-art>svg .hero-stage-three{animation-delay:-3.4s}
+.hero-art>svg .hero-stage-four{animation-delay:-2.5s}
+@keyframes hero-stage-float{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-3px)}
+}
 @media(prefers-reduced-motion:reduce){
   .step-details>.step-card,
   .step-details>.step-card .step-icon svg,
@@ -313,4 +325,9 @@ body{background:var(--route-paper);color:var(--route-ink);font-size:15px}
     animation:none!important;transition:none!important;transform:none!important;
   }
   .step-details::details-content{transition:none!important}
+}
+
+/* Decorative continuous motion is opt-out and never interferes with checklists. */
+@media(prefers-reduced-motion:reduce){
+  .hero-journey-path,.hero-art>svg .hero-stage{animation:none!important;transform:none!important}
 }
