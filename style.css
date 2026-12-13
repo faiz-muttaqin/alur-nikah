@@ -235,3 +235,82 @@ body{background:var(--route-paper);color:var(--route-ink);font-size:15px}
 }
 @media(prefers-reduced-motion:reduce){.step-expand{animation:none!important}.step-more svg{transition:none!important}}
 @media print{.step-expand{box-shadow:none;break-inside:auto}}
+
+
+/* Motion design v4 — informative, short-lived feedback only. No animation library. */
+:root{
+  --motion-fast:150ms;
+  --motion-normal:220ms;
+  --motion-ease:cubic-bezier(.22,.8,.27,1);
+}
+.step-details>.step-card{
+  transition:transform var(--motion-fast) var(--motion-ease),
+             border-color var(--motion-normal) ease,
+             background-color var(--motion-normal) ease,
+             box-shadow var(--motion-normal) ease;
+}
+.step-details>.step-card .step-icon svg{
+  transform-origin:center center;
+  transition:transform var(--motion-normal) var(--motion-ease);
+}
+.step-details>.step-card:hover .step-icon svg,
+.step-details>.step-card:focus-visible .step-icon svg{
+  transform:translateY(-1px) rotate(-3deg) scale(1.04);
+}
+.step-details[open]>.step-card .step-icon svg{
+  animation:icon-ack var(--motion-normal) var(--motion-ease) 1;
+}
+@keyframes icon-ack{
+  0%{transform:rotate(0deg) scale(1)}
+  55%{transform:rotate(-6deg) scale(1.075)}
+  100%{transform:rotate(0deg) scale(1)}
+}
+.step-details .step-more svg{
+  transform-origin:center;
+  transition:transform var(--motion-normal) var(--motion-ease);
+}
+.step-details[open] .step-more svg{transform:rotate(90deg)}
+.step-details .step-expand{animation:panel-appear var(--motion-normal) var(--motion-ease) 1}
+@keyframes panel-appear{
+  from{opacity:.6;transform:translateY(-5px)}
+  to{opacity:1;transform:translateY(0)}
+}
+/* Native details is the baseline; only supporting browsers get the sliding close. */
+@supports (interpolate-size:allow-keywords){
+  .step-details{interpolate-size:allow-keywords}
+  .step-details::details-content{
+    block-size:0;overflow:clip;opacity:0;
+    transition:block-size 240ms var(--motion-ease),
+               opacity var(--motion-fast) ease,
+               content-visibility 240ms allow-discrete;
+  }
+  .step-details[open]::details-content{block-size:auto;opacity:1}
+  .step-details .step-expand{animation:none}
+}
+.doc-row{transition:background-color var(--motion-fast) ease,border-color var(--motion-fast) ease}
+.doc-row.just-checked input{animation:check-tick var(--motion-normal) var(--motion-ease) 1}
+@keyframes check-tick{
+  0%{transform:scale(1)}
+  48%{transform:scale(1.16)}
+  100%{transform:scale(1)}
+}
+.journey-step .step-detail-btn{
+  transition:transform var(--motion-fast) var(--motion-ease),
+             background-color var(--motion-fast) ease;
+}
+.journey-step .step-detail-btn:hover{transform:translateY(-1px)}
+/* Prefer feedback after interaction. Avoid permanently moving decorative route lines. */
+.hero-journey-path{animation:none}
+@media(prefers-reduced-motion:reduce){
+  .step-details>.step-card,
+  .step-details>.step-card .step-icon svg,
+  .step-details>.step-card:hover .step-icon svg,
+  .step-details>.step-card:focus-visible .step-icon svg,
+  .step-details .step-more svg,
+  .step-details .step-expand,
+  .doc-row,.doc-row.just-checked input,
+  .journey-step .step-detail-btn{
+    animation:none!important;transition:none!important;transform:none!important;
+  }
+  .step-details::details-content{transition:none!important}
+}
